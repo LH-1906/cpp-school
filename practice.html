@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自测练习 · Modern C++ 学堂</title>
+<meta name="description" content="18 道 C++ 概念自测题，选完立即看到答案与解析。">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C++</span>
+      <span>Modern C++ 学堂</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="lessons.html">课程</a>
+      <a href="practice.html" class="is-active">自测</a>
+    </nav>
+    <div class="header-progress">已完成 <b id="headerProgress">0/12</b></div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="page-head">
+    <h1>自测练习</h1>
+    <p>18 道单选题，覆盖类型、内存、面向对象、STL 与现代 C++。选中即判分，每题都有解析。</p>
+  </div>
+
+  <div class="quiz-wrap">
+    <div class="quiz-top">
+      <span class="score" id="quizScore">答对 <b>0</b> / 18</span>
+      <div class="bar progress"><i id="quizBar"></i></div>
+      <span class="score" id="quizDone">已作答 0 题</span>
+      <button class="btn btn-ghost btn-sm" id="quizReset" type="button">重新开始</button>
+    </div>
+
+    <div id="quiz"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Modern C++ 学堂 · 纯静态站点，示例基于 C++17</span>
+    <span>
+      <a href="index.html">首页</a> ·
+      <a href="lessons.html">课程目录</a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

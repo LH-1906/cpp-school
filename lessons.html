@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课程目录 · Modern C++ 学堂</title>
+<meta name="description" content="12 节 C++ 系统课程：从环境搭建、内存模型到现代 C++ 与工程实战。">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C++</span>
+      <span>Modern C++ 学堂</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="lessons.html" class="is-active">课程</a>
+      <a href="practice.html">自测</a>
+    </nav>
+    <div class="header-progress">已完成 <b id="headerProgress">0/12</b></div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="page-head">
+    <h1>课程目录</h1>
+    <p>六个阶段、12 节课。建议按顺序阅读；如果你已经有基础，可以直接从「现代 C++」或「工程」开始。</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="chips" id="stageFilter"></div>
+    <div class="overall">
+      <div class="lbl"><span>总体进度</span><b id="overallText">0 / 12 节</b></div>
+      <div class="progress"><i id="overallBar"></i></div>
+    </div>
+  </div>
+
+  <div class="cards" id="lessonGrid" style="padding-bottom: 70px;"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Modern C++ 学堂 · 纯静态站点，示例基于 C++17</span>
+    <span>
+      <a href="index.html">首页</a> ·
+      <a href="practice.html">自测练习</a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

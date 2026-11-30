@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern C++ 学堂 · 从语法到工程实践</title>
+<meta name="description" content="一套面向实战的 C++ 学习站点：12 节精讲、可运行示例、自测练习与进度记录。">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">C++</span>
+      <span>Modern C++ 学堂</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="is-active">首页</a>
+      <a href="lessons.html">课程</a>
+      <a href="practice.html">自测</a>
+    </nav>
+    <div class="header-progress">已完成 <b id="headerProgress">0/12</b></div>
+  </div>
+</header>
+
+<main>
+  <section class="container hero">
+    <div>
+      <span class="eyebrow">C++17 为主 · 覆盖 C++20 新特性</span>
+      <h1>把 C++ 学成<br><span class="grad">可用的工程能力</span></h1>
+      <p class="lead">
+        不从“语法清单”开始，而是从能跑起来的程序开始。每节都有可复制运行的示例、明确的要点，
+        以及需要你亲自动手的练习——学完就能写进项目里。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="lessons.html">开始学习</a>
+        <a class="btn btn-ghost" href="practice.html">先做几道题</a>
+      </div>
+      <div class="hero-meta">
+        <span>12 节精讲</span>
+        <span>18 道自测题</span>
+        <span>进度本地保存</span>
+        <span>无需登录</span>
+      </div>
+    </div>
+
+    <div class="code-card">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <pre><code><span class="t-pre">#include</span> <span class="t-str">&lt;iostream&gt;</span>
+<span class="t-pre">#include</span> <span class="t-str">&lt;vector&gt;</span>
+<span class="t-pre">#include</span> <span class="t-str">&lt;algorithm&gt;</span>
+
+<span class="t-kw">int</span> main() {
+    <span class="t-type">std</span>::vector&lt;<span class="t-kw">int</span>&gt; scores{<span class="t-num">88</span>, <span class="t-num">96</span>, <span class="t-num">71</span>, <span class="t-num">93</span>};
+
+    std::sort(scores.begin(), scores.end());
+
+    <span class="t-kw">for</span> (<span class="t-kw">int</span> s : scores)
+        std::cout &lt;&lt; s &lt;&lt; <span class="t-str">' '</span>;
+
+    <span class="t-kw">return</span> <span class="t-num">0</span>;
+}</code></pre>
+      <div class="terminal"><span class="prompt">$</span> ./scores<span style="margin-left:auto">71 88 93 96</span></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="stats">
+      <div><strong>12</strong><span>节系统课程</span></div>
+      <div><strong>6</strong><span>个能力阶段</span></div>
+      <div><strong>18</strong><span>道概念自测</span></div>
+      <div><strong>1</strong><span>个完整项目实战</span></div>
+    </div>
+  </section>
+
+  <section class="container section">
+    <div class="section-head">
+      <div>
+        <h2>学习路径</h2>
+        <p>按顺序走完，或者只挑你缺的那一段。每节都独立可读。</p>
+      </div>
+      <a class="link-more" href="lessons.html">查看全部课程 →</a>
+    </div>
+
+    <div class="path">
+      <a class="path-card" href="lesson.html?id=env">
+        <span class="step">STEP 01</span>
+        <h3>入门语法</h3>
+        <p>编译工具链、类型与初始化、控制流，先把程序跑起来。</p>
+        <div class="tags"><span class="tag">环境搭建</span><span class="tag">类型系统</span><span class="tag">作用域</span></div>
+      </a>
+      <a class="path-card" href="lesson.html?id=functions">
+        <span class="step">STEP 02</span>
+        <h3>函数与基础</h3>
+        <p>参数怎么传、重载怎么选、声明与定义如何拆分。</p>
+        <div class="tags"><span class="tag">引用传参</span><span class="tag">重载</span><span class="tag">constexpr</span></div>
+      </a>
+      <a class="path-card" href="lesson.html?id=pointers">
+        <span class="step">STEP 03</span>
+        <h3>内存模型</h3>
+        <p>栈与堆、悬垂指针、数组退化，以及现代替代方案。</p>
+        <div class="tags"><span class="tag">指针</span><span class="tag">引用</span><span class="tag">UB</span></div>
+      </a>
+      <a class="path-card" href="lesson.html?id=classes">
+        <span class="step">STEP 04</span>
+        <h3>面向对象</h3>
+        <p>封装、构造析构、RAII、继承与多态的正确打开方式。</p>
+        <div class="tags"><span class="tag">类</span><span class="tag">RAII</span><span class="tag">虚函数</span></div>
+      </a>
+      <a class="path-card" href="lesson.html?id=stl">
+        <span class="step">STEP 05</span>
+        <h3>泛型与 STL</h3>
+        <p>模板、容器、迭代器失效、算法与 lambda、ranges。</p>
+        <div class="tags"><span class="tag">模板</span><span class="tag">vector</span><span class="tag">算法</span></div>
+      </a>
+      <a class="path-card" href="lesson.html?id=project">
+        <span class="step">STEP 06</span>
+        <h3>现代 C++ 与工程</h3>
+        <p>移动语义、智能指针、CMake，最后写一个完整项目。</p>
+        <div class="tags"><span class="tag">移动语义</span><span class="tag">智能指针</span><span class="tag">CMake</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="container section" style="padding-top: 10px;">
+    <div class="section-head">
+      <div>
+        <h2>精选课程</h2>
+        <p>被问得最多的几节，先从这里开始也行。</p>
+      </div>
+      <a class="link-more" href="lessons.html">全部 12 节 →</a>
+    </div>
+    <div class="cards" id="featuredLessons"></div>
+  </section>
+
+  <section class="container section" style="padding-top: 10px;">
+    <div class="section-head">
+      <div>
+        <h2>这套站点的设计原则</h2>
+        <p>尽量少讲“是什么”，多讲“为什么这样写”和“不这样写会怎样”。</p>
+      </div>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="ico">01</div>
+        <h3>先跑通，再理解</h3>
+        <p>每个概念都配可编译的完整代码，而不是只有一行示意。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">02</div>
+        <h3>专讲常见坑</h3>
+        <p>溢出、悬垂指针、迭代器失效、对象切片，都是真实项目里会遇到的。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">03</div>
+        <h3>进度留在本地</h3>
+        <p>学完一节点一下，浏览器本地记录，下次打开就知道学到哪了。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="cta">
+      <div>
+        <h2>从编译器安装到可运行的待办工具</h2>
+        <p>12 节、约 3 小时阅读与练习，完成后你会有自己的 C++ 项目。</p>
+      </div>
+      <a class="btn btn-primary" href="lesson.html?id=env">从第一节开始 →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>Modern C++ 学堂 · 纯静态站点，示例基于 C++17</span>
+    <span>
+      <a href="lessons.html">课程目录</a> ·
+      <a href="practice.html">自测练习</a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
